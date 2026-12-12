@@ -1,4 +1,4 @@
-﻿// FORTRESS module: fortress-tron
+// FORTRESS module: fortress-tron
 
 pub fn module_name() -> &'static str {
     "fortress-tron"
@@ -22,3 +22,5 @@ mod tests {
         assert_eq!(version(), "0.1.0");
     }
 }
+
+pub mod rpc;

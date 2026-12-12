@@ -1,4 +1,4 @@
-﻿[package]
+[package]
 name = "fortress-keys"
 version.workspace = true
 edition.workspace = true
@@ -6,3 +6,4 @@ license.workspace = true
 
 [dependencies]
 zeroize = "1"
+bip39 = { version = "2.1", features = ["rand"] }

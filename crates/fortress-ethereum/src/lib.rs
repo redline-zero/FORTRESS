@@ -1,4 +1,4 @@
-﻿// FORTRESS module: fortress-ethereum
+// FORTRESS module: fortress-ethereum
 
 pub fn module_name() -> &'static str {
     "fortress-ethereum"
@@ -22,3 +22,7 @@ mod tests {
         assert_eq!(version(), "0.1.0");
     }
 }
+
+pub mod rpc;
+
+pub mod token;

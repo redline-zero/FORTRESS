@@ -1,4 +1,4 @@
-﻿// FORTRESS module: fortress-transactions
+// FORTRESS module: fortress-transactions
 
 pub fn module_name() -> &'static str {
     "fortress-transactions"
@@ -22,3 +22,5 @@ mod tests {
         assert_eq!(version(), "0.1.0");
     }
 }
+
+pub mod sandbox;

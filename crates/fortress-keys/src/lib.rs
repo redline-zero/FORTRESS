@@ -1,4 +1,4 @@
-﻿use std::fmt;
+use std::fmt;
 use zeroize::Zeroize;
 
 /// Container for sensitive bytes.
@@ -64,19 +64,14 @@ mod tests {
 
     #[test]
     fn rejects_empty_secret() {
-        assert_eq!(
-            SecretBytes::new(vec![]).err(),
-            Some(KeyError::EmptySecret)
-        );
+        assert_eq!(SecretBytes::new(vec![]).err(), Some(KeyError::EmptySecret));
     }
 
     #[test]
     fn allows_scoped_read_access() {
         let secret = SecretBytes::new(vec![10, 20, 30]).unwrap();
 
-        let sum = secret.with_bytes(|bytes| {
-            bytes.iter().map(|value| *value as u32).sum::<u32>()
-        });
+        let sum = secret.with_bytes(|bytes| bytes.iter().map(|value| *value as u32).sum::<u32>());
 
         assert_eq!(sum, 60);
     }
@@ -95,3 +90,5 @@ mod tests {
 pub fn version() -> &'static str {
     "0.1.0"
 }
+
+pub mod mnemonic;

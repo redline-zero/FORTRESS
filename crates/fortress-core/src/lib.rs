@@ -1,4 +1,4 @@
-﻿// FORTRESS module: fortress-core
+// FORTRESS module: fortress-core
 
 pub fn module_name() -> &'static str {
     "fortress-core"
@@ -22,3 +22,5 @@ mod tests {
         assert_eq!(version(), "0.1.0");
     }
 }
+
+pub mod wallet;

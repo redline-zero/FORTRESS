@@ -1,4 +1,4 @@
-﻿use aes_gcm::{
+use aes_gcm::{
     aead::{Aead, KeyInit},
     Aes256Gcm, Nonce,
 };
@@ -30,8 +30,7 @@ pub fn module_name() -> &'static str {
 /// Encrypts bytes with AES-256-GCM.
 /// A fresh random nonce is generated for each operation.
 pub fn encrypt(key: &[u8; 32], plaintext: &[u8]) -> Result<Vec<u8>, StorageError> {
-    let cipher = Aes256Gcm::new_from_slice(key)
-        .map_err(|_| StorageError::InvalidKey)?;
+    let cipher = Aes256Gcm::new_from_slice(key).map_err(|_| StorageError::InvalidKey)?;
 
     let mut nonce_bytes = [0u8; NONCE_SIZE];
     OsRng.fill_bytes(&mut nonce_bytes);
@@ -53,8 +52,7 @@ pub fn decrypt(key: &[u8; 32], encrypted: &[u8]) -> Result<Vec<u8>, StorageError
         return Err(StorageError::InvalidFile);
     }
 
-    let cipher = Aes256Gcm::new_from_slice(key)
-        .map_err(|_| StorageError::InvalidKey)?;
+    let cipher = Aes256Gcm::new_from_slice(key).map_err(|_| StorageError::InvalidKey)?;
 
     let (nonce_bytes, ciphertext) = encrypted.split_at(NONCE_SIZE);
 
@@ -64,21 +62,14 @@ pub fn decrypt(key: &[u8; 32], encrypted: &[u8]) -> Result<Vec<u8>, StorageError
 }
 
 /// Saves encrypted bytes to a local file.
-pub fn save_encrypted(
-    path: &Path,
-    key: &[u8; 32],
-    plaintext: &[u8],
-) -> Result<(), StorageError> {
+pub fn save_encrypted(path: &Path, key: &[u8; 32], plaintext: &[u8]) -> Result<(), StorageError> {
     let encrypted = encrypt(key, plaintext)?;
     fs::write(path, encrypted)?;
     Ok(())
 }
 
 /// Reads and decrypts a local file.
-pub fn load_encrypted(
-    path: &Path,
-    key: &[u8; 32],
-) -> Result<Vec<u8>, StorageError> {
+pub fn load_encrypted(path: &Path, key: &[u8; 32]) -> Result<Vec<u8>, StorageError> {
     let encrypted = fs::read(path)?;
     decrypt(key, &encrypted)
 }
@@ -129,3 +120,5 @@ mod tests {
         assert!(decrypt(&key2, &encrypted).is_err());
     }
 }
+
+pub mod password_vault;

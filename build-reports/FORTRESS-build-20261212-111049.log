@@ -1,0 +1,87 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212111049
+Имя пользователя: DESKTOP-EJP4VU5\Line
+Запуск от имени пользователя: DESKTOP-EJP4VU5\Line
+Имя конфигурации: 
+Компьютер: DESKTOP-EJP4VU5 (Microsoft Windows NT 10.0.19045.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\FORTRESS-build.ps1
+ИД процесса: 14112
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+FORTRESS BUILD PIPELINE
+Project: C:\FORTRESS
+Started: 2026-12-12 11:10:49
+
+============================================================
+STAGE: Toolchain information
+============================================================
+
+
+
+[PASS] Toolchain information
+
+============================================================
+STAGE: Workspace formatting check
+============================================================
+
+[PASS] Workspace formatting check
+
+============================================================
+STAGE: Workspace compile check
+============================================================
+
+[PASS] Workspace compile check
+
+============================================================
+STAGE: Workspace tests
+============================================================
+
+[PASS] Workspace tests
+
+============================================================
+STAGE: Desktop harness release build
+============================================================
+
+[PASS] Desktop harness release build
+
+============================================================
+STAGE: Source structure audit
+============================================================
+Required source files exist.
+Note: Solana and TRON RPC source files are not yet present in this project snapshot.
+[PASS] Source structure audit
+
+============================================================
+STAGE: Create source archive
+============================================================
+Archive created: C:\FORTRESS\FORTRESS-source-20261212-111049.zip
+[PASS] Create source archive
+
+================ FINAL RESULT ================
+
+Stage                         Passed Details
+-----                         ------ -------
+Toolchain information           True PASS
+Workspace formatting check      True PASS
+Workspace compile check         True PASS
+Workspace tests                 True PASS
+Desktop harness release build   True PASS
+Source structure audit          True PASS
+Create source archive           True PASS
+
+
+Report: C:\FORTRESS\build-reports\FORTRESS-build-20261212-111049.txt
+Log:    C:\FORTRESS\build-reports\FORTRESS-build-20261212-111049.log
+CURRENT SOURCE BUILT AND TESTED. This is not a complete wallet yet.
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212111333
+**********************

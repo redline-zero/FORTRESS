@@ -1,4 +1,4 @@
-﻿[package]
+[package]
 name = "fortress-storage"
 version.workspace = true
 edition.workspace = true
@@ -7,3 +7,5 @@ license.workspace = true
 [dependencies]
 aes-gcm = "0.10"
 rand = "0.8"
+argon2 = "0.5"
+zeroize = "1"
