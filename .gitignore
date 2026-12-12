@@ -1,0 +1,12 @@
+﻿target/
+build/
+dist/
+DerivedData/
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+*.key
+*.keystore
+secrets/

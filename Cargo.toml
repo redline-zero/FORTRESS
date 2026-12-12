@@ -1,0 +1,22 @@
+﻿[workspace]
+resolver = "2"
+members = [
+    "apps/desktop-test",
+    "crates/fortress-core",
+    "crates/fortress-crypto",
+    "crates/fortress-keys",
+    "crates/fortress-storage",
+    "crates/fortress-transactions",
+    "crates/fortress-network",
+    "crates/fortress-bitcoin",
+    "crates/fortress-ethereum",
+    "crates/fortress-ton",
+    "crates/fortress-solana",
+    "crates/fortress-tron",
+    "crates/fortress-ffi"
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

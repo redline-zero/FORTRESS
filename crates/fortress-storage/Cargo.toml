@@ -1,0 +1,9 @@
+﻿[package]
+name = "fortress-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aes-gcm = "0.10"
+rand = "0.8"

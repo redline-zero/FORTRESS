@@ -1,0 +1,18 @@
+﻿[package]
+name = "fortress-desktop-test"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+fortress-core = { path = "../../crates/fortress-core" }
+fortress-crypto = { path = "../../crates/fortress-crypto" }
+fortress-keys = { path = "../../crates/fortress-keys" }
+fortress-storage = { path = "../../crates/fortress-storage" }
+fortress-transactions = { path = "../../crates/fortress-transactions" }
+fortress-network = { path = "../../crates/fortress-network" }
+fortress-bitcoin = { path = "../../crates/fortress-bitcoin" }
+fortress-ethereum = { path = "../../crates/fortress-ethereum" }
+fortress-ton = { path = "../../crates/fortress-ton" }
+fortress-solana = { path = "../../crates/fortress-solana" }
+fortress-tron = { path = "../../crates/fortress-tron" }
